@@ -1,0 +1,10 @@
+REALTIME_BACKEND_URL = https:/$()/realtime-beta.example.invalid
+PIPELINE_BACKEND_URL = https:/$()/voice-beta.example.invalid
+BETA_API_TOKEN =
+APP_BUNDLE_IDENTIFIER = com.company.bossvoicelab
+APP_DEVELOPMENT_TEAM =
+
+#include? "Secrets.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_IDENTIFIER)
+DEVELOPMENT_TEAM = $(APP_DEVELOPMENT_TEAM)

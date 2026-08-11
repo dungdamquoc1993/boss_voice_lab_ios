@@ -1,0 +1,286 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B00000000000000000000091 /* SharedBetaCore in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000081 /* SharedBetaCore */; };
+		B00000000000000000000092 /* OpenAIRealtimeFeature in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000082 /* OpenAIRealtimeFeature */; };
+		B00000000000000000000093 /* CustomPipelineFeature in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000083 /* CustomPipelineFeature */; };
+		B00000000000000000000094 /* SharedBetaCore in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000084 /* SharedBetaCore */; };
+		B00000000000000000000095 /* OpenAIRealtimeFeature in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000085 /* OpenAIRealtimeFeature */; };
+		B00000000000000000000096 /* CustomPipelineFeature in Frameworks */ = {isa = PBXBuildFile; productRef = B00000000000000000000086 /* CustomPipelineFeature */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B00000000000000000000061 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B00000000000000000000032 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B00000000000000000000040;
+			remoteInfo = BossVoiceLab;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B00000000000000000000001 /* BossVoiceLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BossVoiceLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000002 /* BossVoiceLabTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BossVoiceLabTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000012 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		B00000000000000000000013 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		B00000000000000000000014 /* Secrets.xcconfig.example */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig.example; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B00000000000000000000010 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App; sourceTree = "<group>"; };
+		B00000000000000000000011 /* Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Packages/Tests; sourceTree = "<group>"; };
+		B00000000000000000000015 /* BossVoiceLabTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = BossVoiceLabTests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B00000000000000000000020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000091 /* SharedBetaCore in Frameworks */,
+				B00000000000000000000092 /* OpenAIRealtimeFeature in Frameworks */,
+				B00000000000000000000093 /* CustomPipelineFeature in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B00000000000000000000021 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B00000000000000000000094 /* SharedBetaCore in Frameworks */,
+				B00000000000000000000095 /* OpenAIRealtimeFeature in Frameworks */,
+				B00000000000000000000096 /* CustomPipelineFeature in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B00000000000000000000030 = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000010 /* App */,
+				B00000000000000000000011 /* Tests */,
+				B00000000000000000000015 /* BossVoiceLabTests */,
+				B00000000000000000000033 /* Config */,
+				B00000000000000000000031 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B00000000000000000000031 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000001 /* BossVoiceLab.app */,
+				B00000000000000000000002 /* BossVoiceLabTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B00000000000000000000033 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				B00000000000000000000012 /* Debug.xcconfig */,
+				B00000000000000000000013 /* Release.xcconfig */,
+				B00000000000000000000014 /* Secrets.xcconfig.example */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B00000000000000000000040 /* BossVoiceLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00000000000000000000070 /* Build configuration list for PBXNativeTarget "BossVoiceLab" */;
+			buildPhases = (
+				B00000000000000000000050 /* Sources */,
+				B00000000000000000000020 /* Frameworks */,
+				B00000000000000000000052 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (B00000000000000000000010 /* App */);
+			name = BossVoiceLab;
+			packageProductDependencies = (
+				B00000000000000000000081 /* SharedBetaCore */,
+				B00000000000000000000082 /* OpenAIRealtimeFeature */,
+				B00000000000000000000083 /* CustomPipelineFeature */,
+			);
+			productName = BossVoiceLab;
+			productReference = B00000000000000000000001 /* BossVoiceLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B00000000000000000000041 /* BossVoiceLabTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B00000000000000000000071 /* Build configuration list for PBXNativeTarget "BossVoiceLabTests" */;
+			buildPhases = (
+				B00000000000000000000051 /* Sources */,
+				B00000000000000000000021 /* Frameworks */,
+				B00000000000000000000053 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = (B00000000000000000000060 /* PBXTargetDependency */);
+			fileSystemSynchronizedGroups = (
+				B00000000000000000000011 /* Tests */,
+				B00000000000000000000015 /* BossVoiceLabTests */,
+			);
+			name = BossVoiceLabTests;
+			packageProductDependencies = (
+				B00000000000000000000084 /* SharedBetaCore */,
+				B00000000000000000000085 /* OpenAIRealtimeFeature */,
+				B00000000000000000000086 /* CustomPipelineFeature */,
+			);
+			productName = BossVoiceLabTests;
+			productReference = B00000000000000000000002 /* BossVoiceLabTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B00000000000000000000032 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					B00000000000000000000040 = {CreatedOnToolsVersion = 26.6;};
+					B00000000000000000000041 = {CreatedOnToolsVersion = 26.6; TestTargetID = B00000000000000000000040;};
+				};
+			};
+			buildConfigurationList = B00000000000000000000072 /* Build configuration list for PBXProject "BossVoiceLab" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = B00000000000000000000030;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (B00000000000000000000080 /* XCLocalSwiftPackageReference "Packages" */);
+			productRefGroup = B00000000000000000000031 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B00000000000000000000040 /* BossVoiceLab */,
+				B00000000000000000000041 /* BossVoiceLabTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B00000000000000000000052 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		B00000000000000000000053 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B00000000000000000000050 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		B00000000000000000000051 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B00000000000000000000060 /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = B00000000000000000000040 /* BossVoiceLab */; targetProxy = B00000000000000000000061 /* PBXContainerItemProxy */;};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B000000000000000000000A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B00000000000000000000012 /* Debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Info-Debug.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B000000000000000000000A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B00000000000000000000013 /* Release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Info-Release.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks");
+				MARKETING_VERSION = 1.0;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B000000000000000000000A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dungdamquoc1993.bossvoicelab.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BossVoiceLab.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BossVoiceLab";
+			};
+			name = Debug;
+		};
+		B000000000000000000000A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.company.bossvoicelab.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BossVoiceLab.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BossVoiceLab";
+			};
+			name = Release;
+		};
+		B000000000000000000000A4 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ARCHS = arm64; CLANG_ENABLE_MODULES = YES; ENABLE_TESTABILITY = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";}; name = Debug;};
+		B000000000000000000000A5 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ARCHS = arm64; CLANG_ENABLE_MODULES = YES; GCC_C_LANGUAGE_STANDARD = gnu17; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; VALIDATE_PRODUCT = YES;}; name = Release;};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B00000000000000000000070 /* Build configuration list for PBXNativeTarget "BossVoiceLab" */ = {isa = XCConfigurationList; buildConfigurations = (B000000000000000000000A0 /* Debug */, B000000000000000000000A1 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		B00000000000000000000071 /* Build configuration list for PBXNativeTarget "BossVoiceLabTests" */ = {isa = XCConfigurationList; buildConfigurations = (B000000000000000000000A2 /* Debug */, B000000000000000000000A3 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		B00000000000000000000072 /* Build configuration list for PBXProject "BossVoiceLab" */ = {isa = XCConfigurationList; buildConfigurations = (B000000000000000000000A4 /* Debug */, B000000000000000000000A5 /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		B00000000000000000000080 /* XCLocalSwiftPackageReference "Packages" */ = {isa = XCLocalSwiftPackageReference; relativePath = Packages;};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B00000000000000000000081 /* SharedBetaCore */ = {isa = XCSwiftPackageProductDependency; productName = SharedBetaCore;};
+		B00000000000000000000082 /* OpenAIRealtimeFeature */ = {isa = XCSwiftPackageProductDependency; productName = OpenAIRealtimeFeature;};
+		B00000000000000000000083 /* CustomPipelineFeature */ = {isa = XCSwiftPackageProductDependency; productName = CustomPipelineFeature;};
+		B00000000000000000000084 /* SharedBetaCore */ = {isa = XCSwiftPackageProductDependency; productName = SharedBetaCore;};
+		B00000000000000000000085 /* OpenAIRealtimeFeature */ = {isa = XCSwiftPackageProductDependency; productName = OpenAIRealtimeFeature;};
+		B00000000000000000000086 /* CustomPipelineFeature */ = {isa = XCSwiftPackageProductDependency; productName = CustomPipelineFeature;};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B00000000000000000000032 /* Project object */;
+}
